@@ -3,7 +3,7 @@
  "package": "sqlalchemy_monetdb",
  "version": "1.0.0",
  "title": "مكتبة sqlalchemy_monetdb للغة APL",
- "description": "مكتبة sqlalchemy_monetdb للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_monetdb.",
+ "description": "ربط MonetDB بـ SQLAlchemy بأسماء عربية: اللهجة والمترجم.",
  "entry": "sqlalchemy_monetdb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
